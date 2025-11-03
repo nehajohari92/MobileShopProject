@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "591937500178",
+    "project_id": "sudha-shree-products",
+    "storage_bucket": "sudha-shree-products.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:591937500178:android:4b801eb70860a9b8e254cb",
+        "android_client_info": {
+          "package_name": "com.example.sudha_shree_products"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDXK0ZiT8acUCA1iUuLYbufkPx5MSzvyYU"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
